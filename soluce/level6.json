@@ -1,0 +1,1 @@
+{"routes":{"Ar1":{"route":"default","gate":"28.67.238.250"},"Rr1":{"route":"default"},"Ir1":{"route":"28.67.238.0/24"}},"ifs":{"A1":{"mask":"255.255.255.0"},"R1":{"ip":"28.67.238.250"},"R2":{},"S1":{},"Somewhere on the Net":{},"I1":{}}}
